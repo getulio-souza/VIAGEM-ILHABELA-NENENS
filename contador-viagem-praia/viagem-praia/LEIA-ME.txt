@@ -1,0 +1,21 @@
+CONTADOR REGRESSIVO - VIAGEM À PRAIA
+
+1. Abra o arquivo script.js e altere DATA_DA_VIAGEM.
+   Exemplo: "2027-01-15T08:00:00-03:00"
+   Use o formato AAAA-MM-DDTHH:mm:ss-03:00 (horário de Brasília).
+
+2. Coloque uma foto de vocês dois dentro da pasta assets e dê a ela o nome:
+   foto-casal.jpg
+   Se a foto tiver outro nome ou formato, altere o caminho no index.html.
+
+3. Para testar, abra index.html no navegador.
+
+4. Para publicar no GitHub Pages:
+   - Crie um repositório no GitHub.
+   - Envie index.html, style.css, script.js e a pasta assets.
+   - No repositório, abra Settings > Pages.
+   - Em Build and deployment, escolha Deploy from a branch.
+   - Selecione a branch main e a pasta / (root), depois salve.
+   - Aguarde a publicação e compartilhe o endereço exibido pelo GitHub Pages.
+
+A data de exemplo deve ser substituída pela data real da viagem.

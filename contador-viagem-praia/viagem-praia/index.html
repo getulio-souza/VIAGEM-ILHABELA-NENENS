@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087e8b">
+  <meta name="description" content="Uma contagem regressiva para nossa viagem à praia.">
+  <title>Nossa viagem está chegando! ☀️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="sun" aria-hidden="true"></div>
+    <header class="intro">
+      <span class="eyebrow">☀️ Uma aventura a dois</span>
+      <h1>Nosso próximo<br><em>pedacinho do paraíso</em></h1>
+      <p class="subtitle">Sol, mar, descanso e você. Já estamos contando os segundos! ❤️</p>
+    </header>
+
+    <section class="photo-card" aria-label="Nossa foto">
+      <img id="couple-photo" src="assets/nenens.jpg" alt="Foto de nós dois">
+      <div class="photo-caption">Meu lugar favorito é ao seu lado. ♡</div>
+    </section>
+
+    <section class="countdown-section" aria-live="polite">
+      <p class="countdown-heading">Faltam para a nossa viagem...</p>
+      <div class="countdown" id="countdown">
+        <div class="time-box"><span id="days">--</span><small>dias</small></div>
+        <div class="time-box"><span id="hours">--</span><small>horas</small></div>
+        <div class="time-box"><span id="minutes">--</span><small>minutos</small></div>
+        <div class="time-box"><span id="seconds">--</span><small>segundos</small></div>
+      </div>
+      <p class="trip-date" id="trip-date">Preparando as malas e o coração...</p>
+    </section>
+
+    <footer>
+      <span>Feito com amor, pensando em nós dois</span>
+      <span class="footer-heart">♥</span>
+    </footer>
+  </main>
+</body>
+</html>
